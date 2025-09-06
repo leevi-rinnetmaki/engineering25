@@ -20,7 +20,7 @@ class TempatureConverterTest {
         assertEquals(-40, TemperatureConverter.celsiusToFahrenheit(-40), 0.1);
     }
 
-    @org.junit.jupiter.api.Test
+    @Test
     void isExtremeTemperature() {
         assertTrue(TemperatureConverter.isExtremeTemperature(300));
         assertFalse(TemperatureConverter.isExtremeTemperature(10));
