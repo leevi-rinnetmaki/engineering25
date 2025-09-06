@@ -11,8 +11,6 @@ public class TemperatureConverter {
     }
 
     public static boolean isExtremeTemperature(double celsius) {
-        if(celsius < -40d || celsius > 50d) {
-            return true;
-        }else return false;
+        return celsius < -40d || celsius > 50d;
     }
 }
